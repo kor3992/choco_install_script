@@ -1,4 +1,4 @@
-#Disclaimer
+Disclaimer
 
 This project is an independent installer script and is not affiliated with, endorsed by, or sponsored by Chocolatey Software, Inc.
 
